@@ -1,5 +1,5 @@
 {
-  "title": "FIELD-OPS-WITNESS",
+  "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Field Ops Witness",
   "upload_type": "software",
   "description": "Local repository validation tooling and architecture for compact field evidence. No field runtime, device qualification or release is declared.",
   "creators": [
