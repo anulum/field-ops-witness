@@ -17,7 +17,7 @@ from field_validation.inputs import read_file, read_json
 from field_validation.report import Finding, Refusal, Report
 from field_validation.yaml_input import read_yaml
 
-POLICY_SHA256 = "8617012873ef6d758d80ae3229146c6a72395b444b44a07c0919b2bb6964419d"
+POLICY_SHA256 = "2067e97fbd0986429b0b1523b8b4838ffa372cc3f51c32bc778f23f535b8679f"
 
 
 def _mapping(value: object) -> dict[str, object]:
