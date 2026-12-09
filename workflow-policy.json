@@ -27,6 +27,13 @@
     },
     {
       "workflow": "ci.yml",
+      "job": "pages",
+      "category": 9,
+      "owner": "ANULUM maintainers",
+      "kind": "pages"
+    },
+    {
+      "workflow": "ci.yml",
       "job": "quality",
       "category": 2,
       "owner": "ANULUM maintainers",
@@ -188,9 +195,9 @@
     }
   ],
   "workflow_sha256": {
-    "ci.yml": "89a84ff499a59d1460b21e0c8b3e4063b5f3f6d02434e809dc8863453e441ff3",
+    "ci.yml": "f7a4cdc1ce57e7bf4584a32501c473f5dfe6b77a564d576186796511026c7bac",
     "codeql.yml": "e6d412378cdc5ea94f1d242fe42e2febc1a6e10ab0385ddbf33e3704ff77fefc",
-    "docs.yml": "1b42a357416996ff2cd54e161aca2ae2403f4731849e8fe94e9b197d5c87c135",
+    "docs.yml": "a7d713bd0da1e7ac89f6982ef755e63ecdcde60dee0c1ef670e69d46bc52d45a",
     "pre-commit.yml": "9c0cfbc202c1de1e0bfaa34b3101e3200d73ee713015d6733ad1c3ce94d7c757",
     "quality.yml": "4672f8558f60954bd6b85f861e8ed22865b6610295c3549db04380430e6d9af7",
     "sbom.yml": "ebe33458fc18f2112de5ff2a7072ec7cb4309bec522d6cd4d5568a1c9375caae",
@@ -198,7 +205,7 @@
     "security-audit.yml": "84e32fcb8827a71f81fdc5dc517378427bf31e9e851447095f17272ba3c9c80e",
     "tests.yml": "293eaee4eae019606bae3bb93a005b0b4eb783a4ec151b77b4a3d0fe4adfac9c"
   },
-  "provenance_sha256": "11073b81b9421feac769730b4bd5089d193de27fee1d6de4349c32d7afe52c57",
+  "provenance_sha256": "114a0a8a73e2a8b505aa96aad52447767781c4040fac7a8fc3c831af92d34703",
   "category_members": {
     "quality": [
       "quality_main",
