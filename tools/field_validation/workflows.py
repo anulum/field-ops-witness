@@ -17,8 +17,8 @@ from field_validation.inputs import read_file, read_json
 from field_validation.report import Finding, Refusal, Report
 from field_validation.yaml_input import read_yaml
 
-POLICY_SHA256 = "ab92b3835a0ed8045e9f3ba9d424da7c9b28f8d326ae60670ebe492b831df2bb"
-UPLOAD_PAGES = "actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9"
+POLICY_SHA256 = "f9e28f37702fab64e1f63ac05ce0b7635c2cc83da12517047e8ca13574d428e3"
+UPLOAD_PAGES = "actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf"
 DEPLOY_PAGES = "actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346"
 #: The one job that publishes, exactly as reviewed: after the required gate, for a push to main only.
 PAGES_JOB: dict[str, object] = {
