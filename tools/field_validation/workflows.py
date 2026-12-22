@@ -17,7 +17,7 @@ from field_validation.inputs import read_file, read_json
 from field_validation.report import Finding, Refusal, Report
 from field_validation.yaml_input import read_yaml
 
-POLICY_SHA256 = "40ab7996c8db0f880e6bf243535cf8c77aec6031322ffd755466fe0f894c8e83"
+POLICY_SHA256 = "90b15bd319da0eea2a733cf75e19eb3f9c3002db4119d15661074e1ddac01bb9"
 UPLOAD_PAGES = "actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf"
 DEPLOY_PAGES = "actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346"
 #: The one job that publishes, exactly as reviewed: after the required gate, for a push to main only.
